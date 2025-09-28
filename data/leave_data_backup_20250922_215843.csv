@@ -1,0 +1,7 @@
+username,Department,Leave Type,Last Year Leftover Days,Last Year Leftover Hours,This Year Total Days,This Year Total Hours,Used Days,Used Hours,Remaining Days,Remaining Hours,Jan Days,Jan Hours,Feb Days,Feb Hours,Mar Days,Mar Hours,Apr Days,Apr Hours,May Days,May Hours,Jun Days,Jun Hours,Jul Days,Jul Hours,Aug Days,Aug Hours,Sep Days,Sep Hours,Oct Days,Oct Hours,Nov Days,Nov Hours,Dec Days,Dec Hours,Labour Cost
+Alice,Engineering,Paid Leave,2,4,15,8,5,4,10,4,1,0,0,2,1,0,0,0,0,0,1,0,0,2,1,0,0,0,0,0,1,2,0,0,5000
+Bob,Engineering,Paid Leave,1,2,12,6,3,2,9,4,0,0,1,2,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,2,0,0,4500
+Charlie,Sales,Paid Leave,0,0,10,5,2,1,8,4,0,0,1,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,4000
+David,Engineering,Paid Leave,3,5,18,10,7,4,11,6,1,1,0,0,1,1,0,0,1,0,1,1,0,0,1,1,1,0,0,0,1,0,0,0,6000
+eve,HR,Paid Leave,5,8,20,12,10,6,10,6,1,1,1,1,1,1,1,0,1,0,1,1,1,0,1,1,1,0,1,1,0,0,0,0,7000
+Frank,HR,Paid Leave,2,3,14,7,4,2,10,5,1,0,0,1,0,0,0,0,1,0,0,0,0,1,1,0,0,0,1,0,0,0,0,0,4800

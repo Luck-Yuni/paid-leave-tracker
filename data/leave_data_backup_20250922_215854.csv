@@ -1,0 +1,6 @@
+username,password,role,email,department
+alice,pbkdf2:sha256:600000$abc123$7fca7c28d8a9dfd7b198f918fd10a96e20fd3d96e833bbda2d749aafba51d5bb,employee,alice@example.com,Engineering
+bob,pbkdf2:sha256:600000$def456$d9a0830d053b5f2a7645f2c3cd44c1c83b121adca7f3dbdbe4f44f4d9b6c9cb1,manager,bob@example.com,Engineering
+eve,pbkdf2:sha256:600000$ghi789$0831a05b219c0eeedb27b814e93a62e11afdb013d8a78b35f3a75b4e0c6a3a59,employee,eve@example.com,HR
+hr_admin,pbkdf2:sha256:600000$jkl012$51a1eacb2f37df36f8e85e9733c1c4f05c66aa0e9d36b1b4b14c0f9bff6f6402,hr,hr@example.com,HR
+company_head,pbkdf2:sha256:600000$mno345$807dbb4b6a63ff799cf5b908e1d59452f36bb3bdbcd1d9bb4c7f865c3b11a7d5,head,head@example.com,Executive

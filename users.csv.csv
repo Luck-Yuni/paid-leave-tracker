@@ -1,0 +1,6 @@
+Username,Password,Role
+alice,alice123,employee
+bob,bob123,employee
+charlie,charlie123,employee
+david,david123,manager
+eve,eve123,hr

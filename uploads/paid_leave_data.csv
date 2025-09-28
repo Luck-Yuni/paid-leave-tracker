@@ -1,0 +1,5 @@
+username,LastYearLeftoverDays,LastYearLeftoverHours,ThisYearTotalDays,ThisYearTotalHours,UsedDays,UsedHours,RemainingDays,RemainingHours,JanDays,JanHours,FebDays,FebHours,MarDays,MarHours,AprDays,AprHours,MayDays,MayHours,JunDays,JunHours,JulDays,JulHours,AugDays,AugHours,SepDays,SepHours,OctDays,OctHours,NovDays,NovHours,DecDays,DecHours
+alice,5,8,15,40,3,16,17,32,0,0,1,8,0,0,1,8,0,0,0,0,1,8,0,0,0,0,0,0,0,0,0,0
+eve,2,4,20,40,5,16,17,28,1,8,1,8,0,0,1,8,1,8,0,0,0,0,1,8,0,0,0,0,0,0,0,0
+head,0,0,25,40,10,24,15,16,2,8,1,8,2,8,1,8,1,8,0,0,1,8,1,8,1,8,0,0,0,0,0,0
+bob,1,2,18,36,4,12,15,24,0,0,1,4,0,0,1,4,0,0,1,4,0,0,1,4,0,0,1,4,0,0,0,0

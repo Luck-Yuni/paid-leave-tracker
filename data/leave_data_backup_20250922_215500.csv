@@ -1,0 +1,8 @@
+Username,Password,Role,Department
+alice,alice123,employee,Engineering
+bob,bob123,employee,Engineering
+charlie,charlie123,employee,Sales
+david,david123,manager,Engineering
+eve,eve123,hr,HR
+frank,frank123,employee,HR
+

@@ -1,0 +1,5 @@
+username,password,role,department
+alice,alice123,employee,Engineering
+eve,eve123,hr,HR
+head,head123,head,Executive
+bob,bob123,manager,Sales

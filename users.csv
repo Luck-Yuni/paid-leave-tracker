@@ -1,0 +1,5 @@
+name,email,role,department,password,used paid leave days,used paid leave hours,remaining paid leave
+Yuni,Yuni@example.com,employee,Sales,1234,2,1,7
+Bob,bob@example.com,manager,HR,abcd,1,4,8
+Charlie,charlie@example.com,hr,Admin,pass123,6,0.5,4
+Alex,Alex@example.com,employee,Mailroom,12345,2,2,2

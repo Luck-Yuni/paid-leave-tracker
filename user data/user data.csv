@@ -1,0 +1,5 @@
+username,password,role,email,department
+alice,alice123,employee,alice@example.com,Engineering
+bob,bob123,employee,bob@example.com,Engineering
+eve,eve123,hr,eve@example.com,HR
+head,head123,head,head@example.com,Executive

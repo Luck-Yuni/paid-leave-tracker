@@ -1,0 +1,4 @@
+email,hours_leave,days_leave,remaining_days
+alice@example.com,8,1,9
+bob@example.com,4,0.5,11.5
+carol@example.com,0,0,15

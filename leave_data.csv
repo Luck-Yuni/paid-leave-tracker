@@ -1,0 +1,7 @@
+Name,Leave Type,Last Year Leftover Days,Last Year Leftover Hours,This Year Total Days,This Year Total Hours,Used Days,Used Hours,Remaining Days,Jan Days,Jan Hours,Feb Days,Feb Hours,Mar Days,Mar Hours,Apr Days,Apr Hours,May Days,May Hours,Jun Days,Jun Hours,Jul Days,Jul Hours,Aug Days,Aug Hours,Sep Days,Sep Hours,Oct Days,Oct Hours,Nov Days,Nov Hours,Dec Days,Dec Hours
+Alice,Annual Leave,2,4,15,8,5,4,10,1,0,0,0,1,1,0,0,1,1,0,0,0,0,0,0,0,0,1,1,0,0,0,0
+Bob,Annual Leave,1,2,18,10,8,2,12,1,1,1,0,1,0,1,1,1,0,0,0,0,0,1,0,1,0,1,0,0,0,0,0,0
+Charlie,Annual Leave,3,0,20,5,6,6,14,0,0,1,0,1,1,1,0,1,0,0,1,1,0,0,0,1,1,0,0,0,0,0,0,0
+Diana,Annual Leave,0,1,12,4,4,0,8,0,0,0,0,1,0,0,0,1,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0
+Edward,Annual Leave,2,3,17,7,7,3,9,1,0,0,1,1,0,1,1,0,0,0,1,0,1,0,0,0,1,0,0,0,0,0,0,0
+
