@@ -2,3 +2,7 @@ Flask
 gunicorn
 pandas
 openpyxl
+<<<<<<< HEAD
+=======
+
+>>>>>>> a13bff8 (Update requirements.txt for pandas, openpyxl, gunicorn)
